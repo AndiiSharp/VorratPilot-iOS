@@ -1,0 +1,21 @@
+{
+  "appId": "de.vorratpilot.ios",
+  "appName": "VorratPilot",
+  "webDir": "www",
+  "backgroundColor": "#0D4F3C",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0D4F3C",
+    "scrollEnabled": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 400,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#0D4F3C",
+      "showSpinner": false
+    }
+  }
+}

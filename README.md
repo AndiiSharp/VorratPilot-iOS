@@ -1,8 +1,11 @@
-# VorratPilot iOS (v1.0)
+# VorratPilot für iOS
 
-100 % offline Vorrats-, MHD-, Reste-Rezepte- & BBK-Notvorrat-App für iPhone.
+Vorrat, Haltbarkeit, Einkaufsliste, Rezepte und Notvorrat. Ohne Konto, ohne Werbung, ohne Internet.
 
-- **Tests:** 20/20 aus `VorratPilotDomainTests.kt` portiert (`npm ci && npm test && npm run build`)
-- **Tresor:** AES-256-GCM (`VORRATPILOT_ENC_V1`, 100 % kompatibel zu Android)
+Pantry, expiry dates, shopping list, recipes and emergency supplies. No account, no ads, no internet. The app is in German.
 
-Copyright © 2026 Andrej Uvalic. Alle Rechte vorbehalten.
+- Web-Oberfläche: `src-web/` (Vanilla JS, Capacitor), iOS-Projekt: `ios/`
+- `npm ci && npm test && npm run build && npx cap sync ios`
+- [Support](https://andiisharp.github.io/VorratPilot-iOS/support.html) · [Datenschutz / Privacy](https://andiisharp.github.io/VorratPilot-iOS/privacy.html)
+
+© 2026 Andrej Uvalic. Alle Rechte vorbehalten. / All rights reserved.

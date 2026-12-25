@@ -7,15 +7,15 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>de</string>
 	<key>CFBundleLocalizations</key>
-	<array><string>de</string><string>en</string></array>
+	<array><string>de</string></array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>VorratPilot nutzt die Kamera, um MHD-Etiketten und Einkaufsbons zu scannen. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>VorratPilot nutzt die Kamera, um Haltbarkeitsdaten und Kassenbons zu lesen und Fotos von Lebensmitteln aufzunehmen. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>VorratPilot liest von dir ausgewählte Fotos von MHD-Etiketten und Einkaufsbonsn ein. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>VorratPilot übernimmt von dir ausgewählte Fotos von Lebensmitteln. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Mit Face ID entsperrst du deine Verträge.</string>
+	<string>Mit Face ID entsperrst du VorratPilot.</string>
 	<key>CFBundleDisplayName</key>
         <string>VorratPilot</string>
 	<key>CFBundleExecutable</key>

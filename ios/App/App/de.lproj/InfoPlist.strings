@@ -1,3 +1,3 @@
-NSCameraUsageDescription = "VorratPilot nutzt die Kamera, um MHD-Daten und Verpackungen lokal per OCR auszulesen.";
-NSPhotoLibraryUsageDescription = "VorratPilot importiert ausgewählte Fotos lokal auf deinem Gerät.";
-NSFaceIDUsageDescription = "Mit Face ID entsperrst du deinen VorratPilot.";
+NSCameraUsageDescription = "VorratPilot nutzt die Kamera, um Haltbarkeitsdaten und Kassenbons zu lesen und Fotos von Lebensmitteln aufzunehmen. Die Bilder bleiben auf deinem Gerät.";
+NSPhotoLibraryUsageDescription = "VorratPilot übernimmt von dir ausgewählte Fotos von Lebensmitteln. Die Bilder bleiben auf deinem Gerät.";
+NSFaceIDUsageDescription = "Mit Face ID entsperrst du VorratPilot.";
